@@ -1,5 +1,5 @@
 {% set name = "onnx2pytorch" %}
-{% set version = "0.6.0" %}
+{% set version = "0.6.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/onnx2pytorch-{{ version }}.tar.gz
-  sha256: b38762a1426944e1273e808a361011358895dbe7cbd87f2d762e0f058e98afa8
+  sha256: 422194370e6b824fe3532557b6414c9ec3d73af70f4621b9c3e6ec5988fab315
 
 build:
   noarch: python
